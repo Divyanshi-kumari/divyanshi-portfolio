@@ -1,16 +1,104 @@
-# React + Vite
+# Divyanshi Kumari | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal developer portfolio! This website showcases my academic background, technical skills, projects, achievements, and interests in Artificial Intelligence, Machine Learning, and Software Development.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Hi, I'm **Divyanshi Kumari**, a Computer Science and Engineering student specializing in Data Science at **Manipal University Jaipur**.
 
-## React Compiler
+- 🎓 B.Tech CSE (Data Science)
+- 📊 Current CGPA: 8.70/10
+- 🤖 Interested in AI/ML, Deep Learning, and Computer Vision
+- 💻 Practicing Data Structures and Algorithms in C++
+- 🚀 Exploring Software Development and emerging technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Portfolio Sections
 
-## Expanding the Oxlint configuration
+- **Home:** Introduction and professional headline.
+- **About:** Academic background and interests.
+- **Skills:** Programming languages, AI/ML technologies, and development tools.
+- **Projects:** Selected academic and technical projects.
+- **Achievements:** NPTEL certifications and open-source contributions.
+- **Contact:** Links to connect with me.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| RetinaSure | Explainable and uncertainty-aware deep learning framework for diabetic retinopathy grading. |
+| WasteX | Waste classification project exploring cross-dataset generalization and confidence calibration. |
+| Hindi Evidence Retrieval | Hindi evidence retrieval and fact verification using lexical and semantic search. |
+| Demand Forecasting System | Data science project focused on analysing historical demand patterns and estimating future demand. |
+
+## Tech Stack
+
+**Languages:** C++, Python, Java, JavaScript, SQL
+
+**AI/ML:** Machine Learning, Deep Learning, Computer Vision, NLP
+
+**Frameworks & Tools:** React, Flask, TensorFlow, PyTorch, Git, GitHub
+
+## Achievements
+
+- NPTEL Elite Certification – Operating System Fundamentals.
+- NPTEL Elite Certification – Programming in Java.
+- GirlScript Summer of Code contributor: 7 merged pull requests across 4 open-source projects.
+
+## Built With
+
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Lucide React
+- React Icons
+
+## Run Locally
+
+To run this project on your local machine:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Divyanshi-kumari/divyanshi-portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd divyanshi-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal, usually:
+
+   `http://localhost:5173`
+
+6. Create a production build:
+
+   ```bash
+   npm run build
+   ```
+
+## Connect With Me
+
+- **GitHub:** [Divyanshi-kumari](https://github.com/Divyanshi-kumari)
+- **LinkedIn:** [Divyanshi Kumari](https://www.linkedin.com/in/divyanshi-kumari-410004368/)
+- **Email:** [divyanshik152@gmail.com](mailto:divyanshik152@gmail.com)
+
+---
+
+⭐ Thank you for visiting my portfolio repository!
+
+*Designed and developed by Divyanshi Kumari.*
